@@ -1,0 +1,80 @@
+{
+  "name": "@ezstats/ezstats-mcp",
+  "version": "0.5.1",
+  "mcpName": "io.ezstats/ezstats-mcp",
+  "private": false,
+  "description": "Check public websites and verify deployments with an account-free CLI and MCP. Connect an ezStats account for analytics.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ezStats-io/mcp.git"
+  },
+  "homepage": "https://github.com/ezStats-io/mcp#readme",
+  "bugs": {
+    "url": "https://github.com/ezStats-io/mcp/issues"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "ezstats",
+    "analytics",
+    "ai",
+    "claude",
+    "chatgpt",
+    "seo",
+    "website-verification",
+    "site-check",
+    "cli"
+  ],
+  "type": "module",
+  "main": "./dist/stdio.js",
+  "bin": {
+    "ezstats-mcp": "./dist/stdio.js",
+    "ezstats-mcp-hosted": "./dist/hosted.js"
+  },
+  "files": [
+    "dist/**/*.js",
+    "skills/*/SKILL.md",
+    "server.json",
+    "LICENSE",
+    "README.md",
+    "THIRD-PARTY-NOTICES.txt",
+    "site-check-rules.json"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsx src/stdio.ts",
+    "start": "tsx src/stdio.ts",
+    "start:hosted": "tsx src/hosted.ts",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "npm run build && node --test test/*.test.mjs",
+    "prepack": "npm run build",
+    "examples:tools": "node examples/client.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.3",
+    "express": "^4.21.2",
+    "ipaddr.js": "2.5.0",
+    "parse5": "8.1.1",
+    "robots-parser": "3.1.2",
+    "saxes": "6.0.0",
+    "typescript": "^5.7.3",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.1",
+    "@types/node": "^22.13.5",
+    "tsx": "^4.19.2"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "license": "MIT",
+  "overrides": {
+    "@hono/node-server": "^2.1.3",
+    "qs": "^6.17.2",
+    "esbuild": "^0.28.2"
+  }
+}

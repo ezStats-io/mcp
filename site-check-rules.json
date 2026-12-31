@@ -1,0 +1,13 @@
+{
+  "page-access": "Public page access",
+  "robots-file": "Robots policy",
+  "googlebot-access": "Googlebot crawl permission",
+  "ai-search-access": "OAI-SearchBot crawl permission",
+  "robots-noindex": "Search indexing directive",
+  "title": "Page title",
+  "meta-description": "Meta description",
+  "canonical": "Canonical URL",
+  "structured-data": "JSON-LD structured data",
+  "sitemap": "Sitemap discovery",
+  "markdown": "Markdown representation"
+}

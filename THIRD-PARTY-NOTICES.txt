@@ -1,0 +1,17 @@
+ezStats MCP third-party dependencies
+
+This npm package imports the following runtime dependencies. npm installs them
+as separate packages with their own license files.
+
+Dependency                   License    License file in installed package
+@modelcontextprotocol/sdk    MIT        @modelcontextprotocol/sdk/LICENSE
+express                      MIT        express/LICENSE
+zod                          MIT        zod/LICENSE
+ipaddr.js                    MIT        ipaddr.js/LICENSE
+parse5                       MIT        parse5/LICENSE
+robots-parser                MIT        robots-parser/LICENSE.md (see README for test-vector credits)
+typescript                   Apache-2.0 typescript/LICENSE.txt and ThirdPartyNoticeText.txt
+saxes                        ISC        saxes/package.json
+
+Transitive dependencies are distributed through their respective npm packages.
+Their notices are provided in those packages.

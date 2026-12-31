@@ -1,0 +1,8 @@
+{
+  "url": "https://launch.example/services/?lang=en",
+  "before": "<!doctype html><html><head><title>Services</title><meta name=\"description\" content=\"Consulting and training.\"><meta name=\"robots\" content=\"noindex\"><link rel=\"canonical\" href=\"/services/\"><link rel=\"alternate\" type=\"text/markdown\" href=\"/services.md\"></head><body><h1>Services</h1></body></html>",
+  "after": "<!doctype html><html><head><title>Services</title><meta name=\"description\" content=\"Consulting and training.\"><meta name=\"robots\" content=\"index, follow\"><link rel=\"canonical\" href=\"/services/\"><link rel=\"alternate\" type=\"text/markdown\" href=\"/services.md\"></head><body><h1>Services</h1></body></html>",
+  "robots": "User-agent: *\nAllow: /\nSitemap: https://launch.example/sitemap.xml\n",
+  "sitemap": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><url><loc>https://launch.example/services/</loc></url></urlset>",
+  "markdown": "# Services\n\nConsulting and training."
+}

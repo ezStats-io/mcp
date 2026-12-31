@@ -1,0 +1,44 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.ezstats/ezstats-mcp",
+  "title": "ezStats Site Check and analytics",
+  "description": "Check and verify public websites locally for free. Connect ezStats for analytics and Growth.",
+  "version": "0.5.1",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@ezstats/ezstats-mcp",
+      "version": "0.5.1",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "EZSTATS_API_URL",
+          "description": "Base ezStats Agent API URL",
+          "isRequired": false,
+          "format": "string"
+        },
+        {
+          "name": "EZSTATS_API_KEY",
+          "description": "Optional key for connected analytics. Local Site Check works without a key.",
+          "isRequired": false,
+          "isSecret": true,
+          "format": "string"
+        }
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "sse",
+      "url": "https://go.ezstats.io/mcp/sse",
+      "description": "Hosted ezStats MCP endpoint with account-level OAuth connector support for Claude, ChatGPT, and other MCP-compatible clients."
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/ezStats-io/mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://github.com/ezStats-io/mcp"
+}
